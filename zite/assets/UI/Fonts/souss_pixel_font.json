@@ -1,0 +1,13 @@
+{
+  "cell_width": 8,
+  "cell_height": 10,
+  "glyph_width": 5,
+  "glyph_height": 7,
+  "columns": 16,
+  "rows": 6,
+  "first_codepoint": 32,
+  "last_codepoint": 127,
+  "spacing": 1,
+  "baseline_offset_y": 1,
+  "note": "Glyphs are indexed row-major from ASCII 32. Draw with 1px spacing."
+}

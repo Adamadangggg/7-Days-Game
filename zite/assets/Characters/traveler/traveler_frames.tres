@@ -1,0 +1,154 @@
+[gd_resource type="SpriteFrames" load_steps=47 format=3]
+
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/idle/idle_00.png" id="1_idle"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/idle/idle_01.png" id="2_idle"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/idle/idle_02.png" id="3_idle"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/idle/idle_03.png" id="4_idle"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/idle/idle_04.png" id="5_idle"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/idle/idle_05.png" id="6_idle"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/idle/idle_06.png" id="7_idle"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/idle/idle_07.png" id="8_idle"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/run/run_00.png" id="9_run"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/run/run_01.png" id="10_run"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/run/run_02.png" id="11_run"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/run/run_03.png" id="12_run"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/run/run_04.png" id="13_run"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/run/run_05.png" id="14_run"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/run/run_06.png" id="15_run"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/run/run_07.png" id="16_run"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/walk/walk_00.png" id="17_walk"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/walk/walk_01.png" id="18_walk"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/walk/walk_02.png" id="19_walk"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/walk/walk_03.png" id="20_walk"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/walk/walk_04.png" id="21_walk"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/walk/walk_05.png" id="22_walk"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/walk/walk_06.png" id="23_walk"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/walk/walk_07.png" id="24_walk"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/jump/jump_00.png" id="25_jump"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/jump/jump_01.png" id="26_jump"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/jump/jump_02.png" id="27_jump"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/jump/jump_03.png" id="28_jump"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/jump/jump_04.png" id="29_jump"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/jump/jump_05.png" id="30_jump"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/fall/fall_00.png" id="31_fall"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/fall/fall_01.png" id="32_fall"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/fall/fall_02.png" id="33_fall"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/fall/fall_03.png" id="34_fall"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/land/land_00.png" id="35_land"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/land/land_01.png" id="36_land"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/land/land_02.png" id="37_land"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/hurt/hurt_00.png" id="38_hurt"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/hurt/hurt_01.png" id="39_hurt"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/hurt/hurt_02.png" id="40_hurt"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/death/death_00.png" id="41_death"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/death/death_01.png" id="42_death"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/death/death_02.png" id="43_death"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/death/death_03.png" id="44_death"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/death/death_04.png" id="45_death"]
+[ext_resource type="Texture2D" path="res://characters/traveler/animations/death/death_05.png" id="46_death"]
+
+[resource]
+animations = [
+{
+"frames": [
+{"duration": 1.0, "texture": ExtResource("1_idle")},
+{"duration": 1.0, "texture": ExtResource("2_idle")},
+{"duration": 1.0, "texture": ExtResource("3_idle")},
+{"duration": 1.0, "texture": ExtResource("4_idle")},
+{"duration": 1.0, "texture": ExtResource("5_idle")},
+{"duration": 1.0, "texture": ExtResource("6_idle")},
+{"duration": 1.0, "texture": ExtResource("7_idle")},
+{"duration": 1.0, "texture": ExtResource("8_idle")}
+],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+},
+{
+"frames": [
+{"duration": 1.0, "texture": ExtResource("9_run")},
+{"duration": 1.0, "texture": ExtResource("10_run")},
+{"duration": 1.0, "texture": ExtResource("11_run")},
+{"duration": 1.0, "texture": ExtResource("12_run")},
+{"duration": 1.0, "texture": ExtResource("13_run")},
+{"duration": 1.0, "texture": ExtResource("14_run")},
+{"duration": 1.0, "texture": ExtResource("15_run")},
+{"duration": 1.0, "texture": ExtResource("16_run")}
+],
+"loop": true,
+"name": &"run",
+"speed": 12.0
+},
+{
+"frames": [
+{"duration": 1.0, "texture": ExtResource("17_walk")},
+{"duration": 1.0, "texture": ExtResource("18_walk")},
+{"duration": 1.0, "texture": ExtResource("19_walk")},
+{"duration": 1.0, "texture": ExtResource("20_walk")},
+{"duration": 1.0, "texture": ExtResource("21_walk")},
+{"duration": 1.0, "texture": ExtResource("22_walk")},
+{"duration": 1.0, "texture": ExtResource("23_walk")},
+{"duration": 1.0, "texture": ExtResource("24_walk")}
+],
+"loop": true,
+"name": &"walk",
+"speed": 8.0
+},
+{
+"frames": [
+{"duration": 1.0, "texture": ExtResource("25_jump")},
+{"duration": 1.0, "texture": ExtResource("26_jump")},
+{"duration": 1.0, "texture": ExtResource("27_jump")},
+{"duration": 1.0, "texture": ExtResource("28_jump")},
+{"duration": 1.0, "texture": ExtResource("29_jump")},
+{"duration": 1.0, "texture": ExtResource("30_jump")}
+],
+"loop": false,
+"name": &"jump",
+"speed": 10.0
+},
+{
+"frames": [
+{"duration": 1.0, "texture": ExtResource("31_fall")},
+{"duration": 1.0, "texture": ExtResource("32_fall")},
+{"duration": 1.0, "texture": ExtResource("33_fall")},
+{"duration": 1.0, "texture": ExtResource("34_fall")}
+],
+"loop": false,
+"name": &"fall",
+"speed": 8.0
+},
+{
+"frames": [
+{"duration": 1.0, "texture": ExtResource("35_land")},
+{"duration": 1.0, "texture": ExtResource("36_land")},
+{"duration": 1.0, "texture": ExtResource("37_land")}
+],
+"loop": false,
+"name": &"land",
+"speed": 10.0
+},
+{
+"frames": [
+{"duration": 1.0, "texture": ExtResource("38_hurt")},
+{"duration": 1.0, "texture": ExtResource("39_hurt")},
+{"duration": 1.0, "texture": ExtResource("40_hurt")}
+],
+"loop": false,
+"name": &"hurt",
+"speed": 10.0
+},
+{
+"frames": [
+{"duration": 1.0, "texture": ExtResource("41_death")},
+{"duration": 1.0, "texture": ExtResource("42_death")},
+{"duration": 1.0, "texture": ExtResource("43_death")},
+{"duration": 1.0, "texture": ExtResource("44_death")},
+{"duration": 1.0, "texture": ExtResource("45_death")},
+{"duration": 1.0, "texture": ExtResource("46_death")}
+],
+"loop": false,
+"name": &"death",
+"speed": 8.0
+},
+]

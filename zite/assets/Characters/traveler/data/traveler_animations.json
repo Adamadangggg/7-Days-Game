@@ -1,0 +1,132 @@
+{
+  "character": "traveler",
+  "godot_version": "4.x",
+  "frame_size": [
+    168,
+    189
+  ],
+  "pivot": [
+    84,
+    175
+  ],
+  "baseline": 175,
+  "scale": 2,
+  "source_note": "Cut-outs extracted from the uploaded reference sheet. Idle source defects reconstructed from a median plate of the aligned idle cycle. Idle/walk add one cross-dissolve in-between at the lowest-motion gap; run keeps its 7 authored keys plus a subtly leaned in-between; jump, land, hurt and death use authored poses; fall extends the authored airborne poses with a small drift rotation.",
+  "animations": {
+    "idle": {
+      "frames": 8,
+      "fps": 5,
+      "loop": true,
+      "files": [
+        "res://characters/traveler/animations/idle/idle_00.png",
+        "res://characters/traveler/animations/idle/idle_01.png",
+        "res://characters/traveler/animations/idle/idle_02.png",
+        "res://characters/traveler/animations/idle/idle_03.png",
+        "res://characters/traveler/animations/idle/idle_04.png",
+        "res://characters/traveler/animations/idle/idle_05.png",
+        "res://characters/traveler/animations/idle/idle_06.png",
+        "res://characters/traveler/animations/idle/idle_07.png"
+      ],
+      "sheet": "res://characters/traveler/spritesheets/traveler_idle.png"
+    },
+    "run": {
+      "frames": 8,
+      "fps": 12,
+      "loop": true,
+      "files": [
+        "res://characters/traveler/animations/run/run_00.png",
+        "res://characters/traveler/animations/run/run_01.png",
+        "res://characters/traveler/animations/run/run_02.png",
+        "res://characters/traveler/animations/run/run_03.png",
+        "res://characters/traveler/animations/run/run_04.png",
+        "res://characters/traveler/animations/run/run_05.png",
+        "res://characters/traveler/animations/run/run_06.png",
+        "res://characters/traveler/animations/run/run_07.png"
+      ],
+      "sheet": "res://characters/traveler/spritesheets/traveler_run.png"
+    },
+    "walk": {
+      "frames": 8,
+      "fps": 8,
+      "loop": true,
+      "files": [
+        "res://characters/traveler/animations/walk/walk_00.png",
+        "res://characters/traveler/animations/walk/walk_01.png",
+        "res://characters/traveler/animations/walk/walk_02.png",
+        "res://characters/traveler/animations/walk/walk_03.png",
+        "res://characters/traveler/animations/walk/walk_04.png",
+        "res://characters/traveler/animations/walk/walk_05.png",
+        "res://characters/traveler/animations/walk/walk_06.png",
+        "res://characters/traveler/animations/walk/walk_07.png"
+      ],
+      "sheet": "res://characters/traveler/spritesheets/traveler_walk.png"
+    },
+    "jump": {
+      "frames": 6,
+      "fps": 10,
+      "loop": false,
+      "files": [
+        "res://characters/traveler/animations/jump/jump_00.png",
+        "res://characters/traveler/animations/jump/jump_01.png",
+        "res://characters/traveler/animations/jump/jump_02.png",
+        "res://characters/traveler/animations/jump/jump_03.png",
+        "res://characters/traveler/animations/jump/jump_04.png",
+        "res://characters/traveler/animations/jump/jump_05.png"
+      ],
+      "sheet": "res://characters/traveler/spritesheets/traveler_jump.png"
+    },
+    "fall": {
+      "frames": 4,
+      "fps": 8,
+      "loop": false,
+      "files": [
+        "res://characters/traveler/animations/fall/fall_00.png",
+        "res://characters/traveler/animations/fall/fall_01.png",
+        "res://characters/traveler/animations/fall/fall_02.png",
+        "res://characters/traveler/animations/fall/fall_03.png"
+      ],
+      "sheet": "res://characters/traveler/spritesheets/traveler_fall.png"
+    },
+    "land": {
+      "frames": 3,
+      "fps": 10,
+      "loop": false,
+      "files": [
+        "res://characters/traveler/animations/land/land_00.png",
+        "res://characters/traveler/animations/land/land_01.png",
+        "res://characters/traveler/animations/land/land_02.png"
+      ],
+      "sheet": "res://characters/traveler/spritesheets/traveler_land.png"
+    },
+    "hurt": {
+      "frames": 3,
+      "fps": 10,
+      "loop": false,
+      "files": [
+        "res://characters/traveler/animations/hurt/hurt_00.png",
+        "res://characters/traveler/animations/hurt/hurt_01.png",
+        "res://characters/traveler/animations/hurt/hurt_02.png"
+      ],
+      "sheet": "res://characters/traveler/spritesheets/traveler_hurt.png"
+    },
+    "death": {
+      "frames": 6,
+      "fps": 8,
+      "loop": false,
+      "files": [
+        "res://characters/traveler/animations/death/death_00.png",
+        "res://characters/traveler/animations/death/death_01.png",
+        "res://characters/traveler/animations/death/death_02.png",
+        "res://characters/traveler/animations/death/death_03.png",
+        "res://characters/traveler/animations/death/death_04.png",
+        "res://characters/traveler/animations/death/death_05.png"
+      ],
+      "sheet": "res://characters/traveler/spritesheets/traveler_death.png"
+    }
+  },
+  "resized_from": [
+    384,
+    432
+  ],
+  "resize_ratio": 0.4375
+}
